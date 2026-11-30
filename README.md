@@ -1,6 +1,8 @@
 # Automated Market Performance Pipeline & Metrics Dashboard
 An end-to-end data pipeline architecture that automates the daily extraction, data transformation, storage, and visualization of historical sports and market operational data.
 
+![Dashboard Preview](Historical%20Performance%20Intelligence%20Dashboard.png)
+
 ## Live Interactive Dashboard
 (https://public.tableau.com/app/profile/kaitlin.marakoff/viz/HistoricalPerformanceIntelligenceDashboard/TotalWinsKPI#1)
 
